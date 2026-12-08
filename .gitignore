@@ -1,0 +1,4 @@
+tools/source/
+assets/db/hadith.db
+build/
+.dart_tool/
